@@ -5,11 +5,17 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=abdullah21-kamal&label=Profile%20views&color=0e75b6&style=flat" alt="abdullah21-kamal" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abdullah21-kamal" alt="abdullah21-kamal" /></a> </p>
+
 - 🔭 I am a **Computer Engineering PhD Student at KFUPM, specialized in Computer Systems and Application (Computer Vision and Medical Imaging)**
+
 - 🔭 I am a **Teaching and Research Assistant at KFUPM**
+
 - 🔭 I am a graduate of **Communications and Information Engineering at University of Science and Technology at Zewail City in 2023**
+
 - 🔭 **Former Computer Vision Researcher at The American University in Cairo as well as Zewail City of Science and Technology** 
+
 - 🔭 **Former Teaching Assistant at the school of Computational Sciences and Artificial Intelligence, Zewail City**
+
 - 🌱 I studied **Artificial Intellignece, Computer Vision, Machine learning, Natural Language Processing, Deep Learning, Siganl Processing and Data Science**
 
 - 👯 I’m looking to collaborate **AI, Data science and Data Analysis projects**
