@@ -6,7 +6,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abdullah21-kamal" alt="abdullah21-kamal" /></a> </p>
 
-- 🔭 I am a **Computer Engineering PhD Student at KFUPM, specialized in Computer Systems and Application (Computer Vision and Medical Imaging)**
+- 🔭 I am a **Computer Engineering PhD Researcher at KFUPM, specialized in Computer Systems and Application (Computer Vision and Medical Imaging)**
 
 - 🔭 I am a **Teaching and Research Assistant at KFUPM**
 
