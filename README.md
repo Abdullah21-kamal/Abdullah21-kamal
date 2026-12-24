@@ -24,7 +24,7 @@
 
 - 💬 Ask me about **C++,MatLab, python, Deep Learning, Computer Vision, natural language processing, machine learning, signal processing techniques and Communications Engineering**
 
-- 📫 How to reach me **g202518670@kfupm.edu.sa | t-abdullahkamal@zewailcity.edu.eg | abdullah202kamal@gmail.com**
+- 📫 How to reach me **abdullah202kamal@gmail.com**
 
 - ⚡ Fun fact **It's not a problem if I don't know something, but it's a problem when I give up on learning it**
 
